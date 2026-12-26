@@ -1,0 +1,9 @@
+﻿build/
+dist/
+*.class
+*.jar
+*.log
+*.bak*
+.idea/
+.vscode/
+Thumbs.db

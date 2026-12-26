@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "entity0_unseen"
+version = "1.0.0"
+displayName = "ENTITY_0: Unseen"
+authors = "frzcddfre"
+description = "An unseen tension director that listens to voice chat and alters the world when you look away."
+
+[[dependencies.entity0_unseen]]
+    modId = "forge"
+    mandatory = true
+    versionRange = "[47,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.entity0_unseen]]
+    modId = "minecraft"
+    mandatory = true
+    versionRange = "[1.20.1,1.21)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.entity0_unseen]]
+    modId = "voicechat"
+    mandatory = false
+    versionRange = "[1.20.1-2.6.0,)"
+    ordering = "AFTER"
+    side = "BOTH"
